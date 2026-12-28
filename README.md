@@ -1,47 +1,37 @@
-# Mohammad Masahi | محمد مساحی
+<p align="right"><a href="#فارسی">فارسی</a></p>
 
-**Civil engineering · Software development · Engineering automation**
+# Mohammad Masahi
 
-<img src="./river.gif" width="100%" alt="Engineering, water infrastructure and software development illustration">
+I'm a civil engineer. On water projects, I've worked both in the field with survey equipment and back at the office drawing cross sections in AutoCAD. My graduate research at Tarbiat Modares University focuses on qanats.
 
-I work across civil engineering, water resources and software prototyping. My interests span field measurements, CAD automation, embedded systems, mobile utilities, networking and financial data analysis. My master's research at Tarbiat Modares University explored new technologies for qanats.
+<img src="./river.gif" width="100%" alt="Water infrastructure, surveying and software">
 
-I aim to turn isolated tools into modular platforms with documented interfaces, reproducible tests and shared services. Examples of ongoing work include surveying workflows, Android utilities, browser-based learning tools, messaging automation and market analysis. These are development directions, not claims of production readiness.
+Most of my code starts with a task I keep having to repeat.
 
-[LinkedIn](https://www.linkedin.com/in/mohammad-masahi-62588516b/) · [Repositories](https://github.com/mohammadmasahi?tab=repositories)
+- In a drawing, I wanted to see which survey points were paired **before** calculating the elevations between them. That's the idea behind [Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh).
+- While writing my thesis, I kept fixing Persian spacing and checking numbers in Word. I put those tools in [Farhang](https://github.com/mohammadmasahi/Academic-Tools-Farhang).
+- [Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) is where I keep an older Android app called Massah and an experiment with a bot for qanat projects.
+
+I'm learning to program by building these tools. I use AI to draft code, explain parts I don't understand and help me track down bugs. I choose the examples and work out what a good result looks like. For Kaveh, that can be as simple as checking one elevation by hand.
+
+If you spot a mistake, a small example and the result you expected would help me understand it.
+
+[LinkedIn](https://www.linkedin.com/in/mohammad-masahi-62588516b/) · [ORCID](https://orcid.org/0000-0001-9692-247X)
+
+## فارسی
 
 <div dir="rtl" lang="fa">
 
-<h2>درباره من</h2>
-<p>مهندس عمران با زمینه تخصصی مهندسی و مدیریت منابع آب هستم. تجربه کارگاه و دفتر فنی، علاقه‌ام را به ساخت ابزارهایی شکل داده است که کار مهندسی را دقیق‌تر و ساده‌تر می‌کنند. در کنار پژوهش دانشگاهی، روی برنامه‌نویسی سامانه‌های نهفته، خودکارسازی ترسیم و محاسبات، ابزارهای موبایل، ارتباطات شبکه و تحلیل داده کار می‌کنم.</p>
-<p>از ساده‌سازی عملیات نقشه‌برداری و مدیریت داده‌های میدانی تا ساخت ابزارهای یادگیری، پیام‌رسانی و بررسی رفتار بازار، هدفم تبدیل مسئله‌های واقعی به راهکارهای نرم‌افزاری قابل توسعه است. تلاش می‌کنم ابزارهای پراکنده را به مجموعه‌هایی منسجم با رابط‌های مشخص و مستندات روشن تبدیل کنم.</p>
-<p>به همکاری میان مهندسی و توسعه نرم‌افزار علاقه دارم؛ به‌ویژه در پروژه‌هایی که بتوان نتیجه را با داده، محاسبه یا آزمون بررسی کرد.</p>
+من محمد مساحی‌ام، مهندس عمران. توی پروژه‌های آب، هم با گیرندهٔ GPS سرِ زمین بوده‌ام و هم توی دفتر فنی با اتوکد مقطع عرضی کشیده‌ام. موضوع پژوهش ارشدم در دانشگاه تربیت مدرس هم قنات است.
+
+وقتی بین دو ردیف نقطه ارتفاع‌گذاری می‌کنم، ممکن است دو نقطه را اشتباه جفت کنم و باز هم به عددی برسم که کاملاً منطقی به نظر می‌رسد. برای همین در [کاوه](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) می‌خواستم قبل از رسم، جفت‌ها را روی نقشه ببینم.
+
+[فرهنگ](https://github.com/mohammadmasahi/Academic-Tools-Farhang) هم از دل پایان‌نامه‌ام درآمد. بعد از هر ویرایش، دوباره باید نیم‌فاصله‌ها و نحوهٔ نمایش عددها و فرمول‌ها را در ورد چک می‌کردم.
+
+توی [آرش](https://github.com/mohammadmasahi/Engineering-Software-Arash) هم نسخهٔ اندرویدی «مساح» را نگه داشته‌ام و دارم ایدهٔ یک ربات برای پروژه‌های قنات را امتحان می‌کنم.
+
+دارم با حل همین مسئله‌ها برنامه‌نویسی یاد می‌گیرم. برای نوشتن نسخهٔ اول کد و پیدا کردن ایرادها از هوش مصنوعی کمک می‌گیرم. هر جا بخشی از کد را نفهمم، ازش می‌خواهم با مثال توضیح بدهد. مثال‌ها را از کار خودم می‌آورم. مثلاً برای کاوه، اول ارتفاع یک نقطه را دستی حساب می‌کنم تا ببینم برنامه هم به همان عدد می‌رسد یا نه.
+
+اگر جایی نتیجه اشتباه بود، یک مثال کوچک و جوابی که انتظار داشتی خیلی کمکم می‌کند.
+
 </div>
-
-## Technical areas | حوزه‌های فعالیت
-
-| Area | Focus |
-|---|---|
-| Civil engineering | Surveying, CAD, water resources |
-| Embedded systems | AVR, C, IoT |
-| Software | Python, Android, desktop and browser utilities |
-| Networking | Connectivity and messaging automation |
-| Data | Market analysis and research prototypes |
-
-Some work is private or experimental. Public availability and maturity vary.
-
-<!-- masahi-release-index:start -->
-## Projects & releases | پروژه‌ها و نسخه‌ها
-
-Public repositories only. Release pages distinguish downloadable assets from source-only snapshots.
-
-| Public repository | Platform / language | Releases |
-|---|---|---|
-| [Academic-Tools-Farhang](https://github.com/mohammadmasahi/Academic-Tools-Farhang) | 📘 Word / VBA · VBA, Python | [![Word VBA Releases](https://img.shields.io/badge/Word%20VBA%20Releases-185ABD?logo=microsoftword&logoColor=white)](https://github.com/mohammadmasahi/Academic-Tools-Farhang/releases) |
-| [Android-Tools-Radin](https://github.com/mohammadmasahi/Android-Tools-Radin) | 🤖 Android · Java, Kotlin, Shell | [![Android Releases](https://img.shields.io/badge/Android%20Releases-3DDC84?logo=android&logoColor=white)](https://github.com/mohammadmasahi/Android-Tools-Radin/releases) |
-| [Avestan-Angra-Mainyu](https://github.com/mohammadmasahi/Avestan-Angra-Mainyu) | 📄 Source / docs | [![Source Releases](https://img.shields.io/badge/Source%20Releases-586069?logo=github&logoColor=white)](https://github.com/mohammadmasahi/Avestan-Angra-Mainyu/releases) |
-| [Browser-Extensions-Rakhsh](https://github.com/mohammadmasahi/Browser-Extensions-Rakhsh) | 🌐 Browser extension · HTML, JavaScript, CSS | [![Browser Releases](https://img.shields.io/badge/Browser%20Releases-4285F4?logo=googlechrome&logoColor=white)](https://github.com/mohammadmasahi/Browser-Extensions-Rakhsh/releases) |
-| [Desktop-Software-Dena](https://github.com/mohammadmasahi/Desktop-Software-Dena) | 🐍 Python · Python | [![Python Releases](https://img.shields.io/badge/Python%20Releases-3776AB?logo=python&logoColor=white)](https://github.com/mohammadmasahi/Desktop-Software-Dena/releases) |
-| [Engineering-Macros-Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) | 📐 CAD / Lisp · Common Lisp, HTML | [![CAD Lisp Releases](https://img.shields.io/badge/CAD%20Lisp%20Releases-DC382D?logo=autodesk&logoColor=white)](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh/releases) |
-| [Engineering-Software-Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) | 🐍 Python · Python | [![Python Releases](https://img.shields.io/badge/Python%20Releases-3776AB?logo=python&logoColor=white)](https://github.com/mohammadmasahi/Engineering-Software-Arash/releases) |
-<!-- masahi-release-index:end -->
