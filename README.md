@@ -29,3 +29,19 @@ I aim to turn isolated tools into modular platforms with documented interfaces, 
 | Data | Market analysis and research prototypes |
 
 Some work is private or experimental. Public availability and maturity vary.
+
+<!-- masahi-release-index:start -->
+## Projects & releases | پروژه‌ها و نسخه‌ها
+
+Public repositories only. Release pages distinguish downloadable assets from source-only snapshots.
+
+| Public repository | Platform / language | Releases |
+|---|---|---|
+| [Academic-Tools-Farhang](https://github.com/mohammadmasahi/Academic-Tools-Farhang) | 📘 Word / VBA · VBA, Python | [![Word VBA Releases](https://img.shields.io/badge/Word%20VBA%20Releases-185ABD?logo=microsoftword&logoColor=white)](https://github.com/mohammadmasahi/Academic-Tools-Farhang/releases) |
+| [Android-Tools-Radin](https://github.com/mohammadmasahi/Android-Tools-Radin) | 🤖 Android · Java, Kotlin, Shell | [![Android Releases](https://img.shields.io/badge/Android%20Releases-3DDC84?logo=android&logoColor=white)](https://github.com/mohammadmasahi/Android-Tools-Radin/releases) |
+| [Avestan-Angra-Mainyu](https://github.com/mohammadmasahi/Avestan-Angra-Mainyu) | 📄 Source / docs | [![Source Releases](https://img.shields.io/badge/Source%20Releases-586069?logo=github&logoColor=white)](https://github.com/mohammadmasahi/Avestan-Angra-Mainyu/releases) |
+| [Browser-Extensions-Rakhsh](https://github.com/mohammadmasahi/Browser-Extensions-Rakhsh) | 🌐 Browser extension · HTML, JavaScript, CSS | [![Browser Releases](https://img.shields.io/badge/Browser%20Releases-4285F4?logo=googlechrome&logoColor=white)](https://github.com/mohammadmasahi/Browser-Extensions-Rakhsh/releases) |
+| [Desktop-Software-Dena](https://github.com/mohammadmasahi/Desktop-Software-Dena) | 🐍 Python · Python | [![Python Releases](https://img.shields.io/badge/Python%20Releases-3776AB?logo=python&logoColor=white)](https://github.com/mohammadmasahi/Desktop-Software-Dena/releases) |
+| [Engineering-Macros-Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) | 📐 CAD / Lisp · Common Lisp, HTML | [![CAD Lisp Releases](https://img.shields.io/badge/CAD%20Lisp%20Releases-DC382D?logo=autodesk&logoColor=white)](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh/releases) |
+| [Engineering-Software-Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) | 🐍 Python · Python | [![Python Releases](https://img.shields.io/badge/Python%20Releases-3776AB?logo=python&logoColor=white)](https://github.com/mohammadmasahi/Engineering-Software-Arash/releases) |
+<!-- masahi-release-index:end -->
