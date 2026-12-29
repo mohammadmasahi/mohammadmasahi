@@ -2,61 +2,81 @@
 
 # Mohammad Masahi
 
-**Civil Engineer | Water Infrastructure, Irrigation & Surveying**
+**Civil Engineer | Water Infrastructure, Irrigation & Engineering Software**
 
-I have more than five years of experience in water infrastructure, from field surveys and channel design to construction supervision and contract administration. In Isfahan Province, Iran, I supervised the rehabilitation of qanats, the underground galleries that carry groundwater to the surface by gravity. I also prepared quantity take-offs and cost estimates and reviewed contractors’ progress claims for rehabilitation works.
+I’m a civil engineer with more than five years of experience in water infrastructure. My work connects the measurements taken in the field with the decisions made in the design office and on site.
+
+I’ve designed water conveyance channels, supervised pipe installation on a **94-hectare low-pressure irrigation scheme** and overseen qanat rehabilitation works in Isfahan Province, Iran. I’ve also prepared cost estimates and reviewed contractors’ progress claims.
 
 [LinkedIn](https://www.linkedin.com/in/mohammad-masahi-62588516b/) · [ORCID](https://orcid.org/0000-0001-9692-247X)
 
 <img src="./river.gif" width="100%" alt="Water infrastructure, surveying and software">
 
-## Fieldwork and research
+## How I work with project teams
 
-On a **94-hectare low-pressure irrigation scheme**, I supervised pipe installation and site works. My surveying and design work has included dual-frequency GPS surveys, longitudinal profiles, cross-sections and as-built drawings for irrigation and water supply networks. I use AutoCAD and Civil 3D to turn field measurements into drawings for construction and review.
+When a drawing and a contractor’s claim disagree, I start by listening to the people closest to the work. A surveyor can explain how a level was taken. A site supervisor can explain why a route changed. A reviewer needs to know which drawing reflects the work completed.
 
-My master’s research in Water Resources Engineering and Management at Tarbiat Modares University examines why sediment accumulates in qanats and how to reduce deposition. For a rehabilitation team, the practical question is what causes sediment to build up again after a channel has been cleared.
+My contribution is to bring those accounts together, identify what still needs checking and document the basis for a decision. That approach informs how I prepare as-built drawings in AutoCAD and Civil 3D, record site discussions and assess quantities for payment.
 
-## Engineering tools
+## From rehabilitation to research
 
-**[Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) · Survey geometry and CAD**  
-In the MidGrade example, swapping two survey points changes the alignment but leaves every interpolated elevation unchanged. A plan view reveals the crossing that an elevation check alone would miss.
+Supervising the rehabilitation of qanats, the underground channels that convey groundwater by gravity, gave me a lasting interest in what happens after a channel is cleared. My master’s research in Water Resources Engineering and Management at Tarbiat Modares University examines the causes of sediment deposition in qanats and ways to reduce it.
 
-**[Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) · Water infrastructure software**  
-The qanat messaging prototype reports an unknown condition when readings are unavailable, so a missing reading cannot be mistaken for a confirmed fault. Live sensor integration is still pending.
+## Selected engineering tools
+
+**[Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) · Survey verification**  
+In the MidGrade example, two incorrectly paired survey points produce the expected elevations. Plotting the connections in plan exposes the error. The example gives a survey team a simple way to explain and reproduce the discrepancy.
+
+**[Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) · Monitoring prototypes**  
+A qanat messaging prototype distinguishes an unavailable reading from a confirmed fault. It reports uncertainty explicitly and has no live sensor connection.
 
 **[Farhang](https://github.com/mohammadmasahi/Academic-Tools-Farhang) · Technical documentation**  
-Word macros support Persian technical writing. One tool previews numbered equation tables so the author can remove printed borders without rewriting equations or cross-references.
+A Word macro lets authors review numbered equation tables individually before removing printed borders, preserving the equations and cross-references.
 
-I also program AVR microcontrollers in C. For software development, I use ChatGPT, Claude and Qwen to help write and debug code. I define the engineering requirements, choose test cases and assess the results.
+## Where I’m heading
+
+I program AVR microcontrollers in C and want to deepen my work in instrumentation and data quality. I welcome collaboration with water engineers, surveyors and embedded systems developers on field monitoring, particularly where a team must decide whether a reading warrants a site inspection.
+
+I use ChatGPT, Claude and Qwen to help write and debug code. I take responsibility for the engineering assumptions, the choice of test cases and the interpretation of results.
 
 ## فارسی
 
 <div dir="rtl" lang="fa">
 
-### محمد مساحی | مهندس عمران، زیرساخت‌های آب، آبیاری و نقشه‌برداری
+### محمد مساحی | مهندس عمران، زیرساخت‌های آب، آبیاری و نرم‌افزارهای مهندسی
 
-بیش از پنج سال در پروژه‌های آب، از برداشت میدانی و طراحی کانال‌های انتقال آب تا نظارت بر اجرا و رسیدگی به صورت‌وضعیت پیمانکاران، فعالیت کرده‌ام. در استان اصفهان بر عملیات مرمت و بازسازی قنات‌ها نظارت داشته‌ام و در دفتر فنی، متره و برآورد هزینه‌های مرمت و بررسی صورت‌وضعیت‌ها را بر عهده داشته‌ام.
+مهندس عمران هستم و بیش از پنج سال در پروژه‌های زیرساختی آب فعالیت کرده‌ام. بخش مهمی از کارم تطبیق داده‌های نقشه‌برداری با نقشه‌های اجرایی و آن چیزی است که در کارگاه اجرا می‌شود.
 
-### تجربه اجرایی و پژوهش
+طراحی کانال‌های انتقال آب، سرپرستی اجرای خطوط لوله در **طرح آبیاری کم‌فشار ۹۴ هکتاری**، نظارت بر مرمت قنات‌های استان اصفهان و رسیدگی به صورت‌وضعیت پیمانکاران از جمله مسئولیت‌هایم بوده‌اند.
 
-در طرح آبیاری کم‌فشار **۹۴ هکتاری**، سرپرستی کارگاه و اجرای خطوط لوله را بر عهده داشتم. در پروژه‌های آبیاری و آبرسانی نیز با گیرنده‌های دوفرکانسه GPS برداشت زمینی انجام داده‌ام و برای تهیه پروفیل‌های طولی، مقاطع عرضی و نقشه‌های چون‌ساخت از AutoCAD و Civil 3D استفاده کرده‌ام.
+### شیوه همکاری با تیم پروژه
 
-موضوع پایان‌نامه کارشناسی ارشدم در رشته مهندسی و مدیریت منابع آب دانشگاه تربیت مدرس، بررسی علل رسوب‌گذاری در قنات‌ها و راهکارهای کاهش آن است. از دید مهندسی، این موضوع یک پرسش عملی را پیش می‌کشد. چه عواملی باعث می‌شوند پس از لایروبی، رسوب دوباره در مسیر جریان انباشته شود؟
+وقتی صورت‌وضعیت پیمانکار با نقشه هم‌خوانی ندارد، ابتدا به تجربه مستقیم افراد رجوع می‌کنم. نقشه‌بردار می‌تواند روش برداشت تراز را توضیح دهد و مسئول اجرا از علت تغییر مسیر بگوید. برای رسیدگی به صورت‌وضعیت نیز باید روشن باشد کدام نقشه، وضعیت واقعی کار را نشان می‌دهد.
 
-### ابزارهای مهندسی
+نقش خودم را در این میان، کنار هم گذاشتن شواهد، مشخص کردن موارد نیازمند بررسی و ثبت مبنای تصمیم می‌دانم. این رویکرد را در تهیه نقشه‌های چون‌ساخت با AutoCAD و Civil 3D، تنظیم صورت‌جلسات فنی و بررسی مقادیر کارکرد پیمانکار به کار می‌گیرم.
 
-**[کاوه](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) | نقشه‌برداری و ترسیم**
+### از مرمت قنات تا پژوهش دانشگاهی
 
-در نمونه محاسباتی MidGrade، با جابه‌جایی دو نقطه، مسیر خطوط اتصال عوض می‌شود اما تراز تمام نقاط میانی ثابت می‌ماند. نمایش خطوط در پلان، خطایی را آشکار می‌کند که با کنترل ترازها به‌تنهایی دیده نمی‌شود.
+یکی از پرسش‌های مهم در مرمت قنات این است که چرا پس از لایروبی، رسوب دوباره در مسیر جریان انباشته می‌شود. در پایان‌نامه کارشناسی ارشد مهندسی و مدیریت منابع آب دانشگاه تربیت مدرس، علل رسوب‌گذاری در قنات‌ها و راهکارهای کاهش آن را بررسی می‌کنم.
 
-**[آرش](https://github.com/mohammadmasahi/Engineering-Software-Arash) | نرم‌افزارهای حوزه آب**
+### گزیده ابزارهای مهندسی
 
-در نمونه آزمایشی پیام‌رسان قنات، نبود داده حسگر به‌معنای خرابی یا قطع ارتباط تلقی نمی‌شود. برنامه در این شرایط وضعیت را «نامشخص» اعلام می‌کند. این نسخه هنوز به حسگر واقعی متصل نیست.
+**[کاوه](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) | کنترل هندسه برداشت**
+
+در مثال MidGrade، با جابه‌جایی دو نقطه، ترازهای محاسبه‌شده همچنان درست به نظر می‌رسند. ترسیم خطوط اتصال در پلان، خطا را آشکار می‌کند و به تیم نقشه‌برداری امکان می‌دهد علت اختلاف را بازسازی و بررسی کند.
+
+**[آرش](https://github.com/mohammadmasahi/Engineering-Software-Arash) | پایش زیرساخت‌های آب**
+
+نمونه آزمایشی پیام‌رسان قنات، نبود داده را از خرابی تأییدشده تفکیک می‌کند. تا زمانی که داده‌ای در دسترس نباشد، وضعیت «نامشخص» اعلام می‌شود. این نسخه هنوز به حسگر واقعی متصل نیست.
 
 **[فرهنگ](https://github.com/mohammadmasahi/Academic-Tools-Farhang) | مستندسازی فنی**
 
-ماکروهای ورد این مجموعه برای ویرایش متون فنی فارسی طراحی شده‌اند. یکی از ابزارها جدول‌های حاوی روابط شماره‌دار را برای بازبینی نشان می‌دهد تا نویسنده بتواند حاشیه‌های چاپی را با حفظ فرمول‌ها و ارجاعات حذف کند.
+ماکروی ورد به نویسنده امکان می‌دهد پیش از حذف حاشیه‌های چاپی، جدول‌های معادلات شماره‌دار را جداگانه بررسی کند و ساختار فرمول‌ها و ارجاعات را حفظ کند.
 
-در کنار پروژه‌های عمرانی، برای میکروکنترلرهای AVR به زبان C برنامه‌نویسی می‌کنم. در توسعه نرم‌افزار از ChatGPT، Claude و Qwen برای نوشتن و اشکال‌زدایی کد کمک می‌گیرم. تعریف نیازهای مهندسی، انتخاب آزمون‌ها و ارزیابی نتایج را خودم انجام می‌دهم.
+### مسیر توسعه حرفه‌ای
+
+برای میکروکنترلرهای AVR به زبان C برنامه‌نویسی می‌کنم و می‌خواهم دانشم را در زمینه ابزار دقیق و ارزیابی کیفیت داده‌های میدانی گسترش دهم. از همکاری با مهندسان آب، نقشه‌برداران و متخصصان سامانه‌های نهفته استقبال می‌کنم، به‌ویژه در طرح‌هایی که باید از روی داده حسگر درباره ضرورت بازدید میدانی تصمیم گرفت.
+
+برای نوشتن و اشکال‌زدایی کد از ChatGPT، Claude و Qwen کمک می‌گیرم. مسئولیت انتخاب فرض‌های مهندسی، طراحی آزمون‌ها و تفسیر نتایج را خودم بر عهده می‌گیرم.
 
 </div>
