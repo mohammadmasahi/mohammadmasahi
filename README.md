@@ -2,19 +2,23 @@
 
 # Mohammad Masahi
 
-I'm a civil engineer. On water projects, I've worked both in the field with survey equipment and back at the office drawing cross sections in AutoCAD. My graduate research at Tarbiat Modares University focuses on qanats.
+**Civil engineer | Water infrastructure and surveying**
+
+My work on water projects spans field surveys and the preparation of cross-sections in AutoCAD. At Tarbiat Modares University, my graduate research focuses on qanats, the underground channels that convey groundwater by gravity.
 
 <img src="./river.gif" width="100%" alt="Water infrastructure, surveying and software">
 
-Most of my code starts with a task I keep having to repeat.
+## From field measurements to design checks
 
-- In a drawing, I wanted to see which survey points were paired **before** calculating the elevations between them. That's the idea behind [Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh).
-- While writing my thesis, I kept fixing Persian spacing and checking numbers in Word. I put those tools in [Farhang](https://github.com/mohammadmasahi/Academic-Tools-Farhang).
-- [Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) is where I keep an older Android app called Massah and an experiment with a bot for qanat projects.
+Two survey points can be paired incorrectly and still produce a plausible elevation. In one of my test cases, swapping the endpoints leaves every interpolated elevation unchanged. The error becomes visible when the connecting lines cross in plan. That distinction shapes how I develop engineering tools and choose test cases.
 
-I'm learning to program by building these tools. I use AI to draft code, explain parts I don't understand and help me track down bugs. I choose the examples and work out what a good result looks like. For Kaveh, that can be as simple as checking one elevation by hand.
+| Project | Engineering task |
+| --- | --- |
+| [Kaveh](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) | Check survey point pairings in plan and interpolate intermediate coordinates in AutoCAD. |
+| [Farhang](https://github.com/mohammadmasahi/Academic-Tools-Farhang) | Review numbered equation tables in Word while preserving the equation and its references. |
+| [Arash](https://github.com/mohammadmasahi/Engineering-Software-Arash) | Explore how a messaging prototype can distinguish missing sensor data from a confirmed condition at a qanat. |
 
-If you spot a mistake, a small example and the result you expected would help me understand it.
+I define the engineering problem, select test cases and review the results. I use ChatGPT, Claude and Qwen to help draft and debug code.
 
 [LinkedIn](https://www.linkedin.com/in/mohammad-masahi-62588516b/) · [ORCID](https://orcid.org/0000-0001-9692-247X)
 
@@ -22,16 +26,20 @@ If you spot a mistake, a small example and the result you expected would help me
 
 <div dir="rtl" lang="fa">
 
-من محمد مساحی‌ام، مهندس عمران. توی پروژه‌های آب، هم با گیرندهٔ GPS سرِ زمین بوده‌ام و هم توی دفتر فنی با اتوکد مقطع عرضی کشیده‌ام. موضوع پژوهش ارشدم در دانشگاه تربیت مدرس هم قنات است.
+### محمد مساحی | مهندس عمران، زیرساخت‌های آب و نقشه‌برداری
 
-وقتی بین دو ردیف نقطه ارتفاع‌گذاری می‌کنم، ممکن است دو نقطه را اشتباه جفت کنم و باز هم به عددی برسم که کاملاً منطقی به نظر می‌رسد. برای همین در [کاوه](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) می‌خواستم قبل از رسم، جفت‌ها را روی نقشه ببینم.
+در پروژه‌های آب، از برداشت میدانی تا تهیه مقاطع عرضی در اتوکد فعالیت کرده‌ام. پژوهش کارشناسی ارشدم در دانشگاه تربیت مدرس بر قنات‌ها متمرکز است.
 
-[فرهنگ](https://github.com/mohammadmasahi/Academic-Tools-Farhang) هم از دل پایان‌نامه‌ام درآمد. بعد از هر ویرایش، دوباره باید نیم‌فاصله‌ها و نحوهٔ نمایش عددها و فرمول‌ها را در ورد چک می‌کردم.
+### از برداشت میدانی تا کنترل نقشه
 
-توی [آرش](https://github.com/mohammadmasahi/Engineering-Software-Arash) هم نسخهٔ اندرویدی «مساح» را نگه داشته‌ام و دارم ایدهٔ یک ربات برای پروژه‌های قنات را امتحان می‌کنم.
+در یکی از نمونه‌های نقشه‌برداری، با جابه‌جایی دو نقطه انتهایی، تراز تمام نقاط میانی ثابت می‌ماند. خطا زمانی آشکار می‌شود که خطوط اتصال در پلان یکدیگر را قطع می‌کنند. این نمونه نشان می‌دهد چرا هنگام طراحی ابزارهای مهندسی، در کنار محاسبات عددی، هندسه مسئله را هم بررسی می‌کنم.
 
-دارم با حل همین مسئله‌ها برنامه‌نویسی یاد می‌گیرم. برای نوشتن نسخهٔ اول کد و پیدا کردن ایرادها از هوش مصنوعی کمک می‌گیرم. هر جا بخشی از کد را نفهمم، ازش می‌خواهم با مثال توضیح بدهد. مثال‌ها را از کار خودم می‌آورم. مثلاً برای کاوه، اول ارتفاع یک نقطه را دستی حساب می‌کنم تا ببینم برنامه هم به همان عدد می‌رسد یا نه.
+[کاوه](https://github.com/mohammadmasahi/Engineering-Macros-Kaveh) برای کنترل نحوه اتصال نقاط برداشت‌شده در پلان و درون‌یابی مختصات نقاط میانی در اتوکد است.
 
-اگر جایی نتیجه اشتباه بود، یک مثال کوچک و جوابی که انتظار داشتی خیلی کمکم می‌کند.
+[فرهنگ](https://github.com/mohammadmasahi/Academic-Tools-Farhang) ابزارهایی برای بازبینی جدول‌های معادلات شماره‌دار در ورد با حفظ ساختار رابطه و ارجاعات آن فراهم می‌کند.
+
+در [آرش](https://github.com/mohammadmasahi/Engineering-Software-Arash) یک نمونه آزمایشی پیام‌رسان برای قنات‌ها را توسعه می‌دهم تا نبود داده حسگر با وضعیت تأییدشده قنات اشتباه نشود.
+
+تعریف مسئله مهندسی، انتخاب نمونه‌های آزمون و ارزیابی نتایج را بر عهده دارم. برای تهیه پیش‌نویس کد و رفع خطاها از ChatGPT، Claude و Qwen کمک می‌گیرم.
 
 </div>
